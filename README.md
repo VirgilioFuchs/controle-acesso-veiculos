@@ -224,4 +224,4 @@ Ele nao inclui:
 
 ## Licenca
 
-Este repositorio nao possui licenca declarada ainda. Adicione uma licenca explicita antes de distribuicao ampla.
+Este repositorio usa a licenca MIT. Veja o arquivo `LICENSE` para os termos completos.
