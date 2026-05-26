@@ -1,0 +1,19 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/acesso.svg</file>
+        <file>images/admin-perfil.svg</file>
+        <file>images/folha-escrita.svg</file>
+        <file>images/filtro.svg</file>
+        <file>images/grafico.svg</file>
+        <file>images/spin-up-light.svg</file>
+        <file>images/spin-down-light.svg</file>
+        <file alias="qml/relatorios/ReportDashboard.qml">ui/relatorios/qml/ReportDashboard.qml</file>
+        <file alias="qml/relatorios/MetricCard.qml">ui/relatorios/qml/MetricCard.qml</file>
+        <file alias="qml/relatorios/InteractiveDonutChart.qml">ui/relatorios/qml/InteractiveDonutChart.qml</file>
+        <file alias="qml/relatorios/GeneralTable.qml">ui/relatorios/qml/GeneralTable.qml</file>
+        <file alias="qml/relatorios/InteractiveBarChart.qml">ui/relatorios/qml/InteractiveBarChart.qml</file>
+    </qresource>
+    <qresource prefix="/catalogs">
+        <file>data/vehicle_catalog.json</file>
+    </qresource>
+</RCC>

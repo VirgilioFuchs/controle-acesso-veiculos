@@ -1,0 +1,252 @@
+﻿{
+  "Carro": {
+    "Chevrolet": [
+      "Onix",
+      "Prisma",
+      "Spin",
+      "Tracker",
+      "Colorado S10",
+      "Montana"
+    ],
+    "Fiat": [
+      "Argo",
+      "Argo Trekking",
+      "Mobi",
+      "Pulse",
+      "Uno",
+      "Uno Way",
+      "Cronos",
+      "Fastback",
+      "Strada",
+      "Toro"
+    ],
+    "Ford": [
+      "Focus",
+      "Ranger",
+      "Bronco",
+      "Territory",
+      "Maverick",
+      "Mustang"
+    ],
+    "Honda": [
+      "Civic",
+      "City",
+      "HR-V",
+      "CR-V"
+    ],
+    "Hyundai": [
+      "HB20",
+      "Creta",
+      "Tucson",
+      "Santa Fe",
+      "Ioniq 5"
+    ],
+    "Renault": [
+      "Kwid",
+      "Logan",
+      "Sandero",
+      "Duster",
+      "Oroch"
+    ],
+    "Volkswagen": [
+      "Gol",
+      "Polo",
+      "Saveiro",
+      "Golf",
+      "Jetta",
+      "T-Cross",
+      "Nivus",
+      "Taos",
+      "Tiguan"
+    ],
+    "Toyota": [
+      "Corolla",
+      "Corolla Cross",
+      "Hilux",
+      "SW4",
+      "Yaris"
+    ],
+    "Jeep": [
+      "Renegade",
+      "Compass",
+      "Commander"
+    ],
+    "Nissan": [
+      "Kicks",
+      "Frontier"
+    ],
+    "BMW": [
+      "Série 3",
+      "Série 5",
+      "X1",
+      "X3",
+      "X5",
+      "X6"
+    ],
+    "Mercedes-Benz": [
+      "Classe C",
+      "Classe E",
+      "GLA",
+      "GLC",
+      "GLS"
+    ],
+    "Audi": [
+      "A3",
+      "A4",
+      "Q3",
+      "Q5"
+    ],
+    "Tesla": [
+      "Model 3",
+      "Model Y",
+      "Model S",
+      "Model X",
+      "Cybertruck"
+    ]
+  },
+  "Moto": {
+    "Honda": [
+      "Biz 125",
+      "CG 160",
+      "PCX 160",
+      "Pop 110i",
+      "NXR 160 Bros",
+      "Tornado 250",
+      "Tornado 300",
+      "XRE 190",
+      "XRE 300",
+      "CB 300F Twister",
+      "CB 500F",
+      "CB 650R",
+      "CB 750 Hornet",
+      "CRF 250F",
+      "CRF 250R",
+      "CRF 450R",
+      "GL 1800 Gold Wing"
+    ],
+    "Yamaha": [
+      "Factor 150",
+      "Fazer 250",
+      "Neo 125",
+      "YBR 125 Factor",
+      "FZ-15",
+      "NMAX 160",
+      "XMAX 250",
+      "MT-03",
+      "MT-07",
+      "Lander 250",
+      "Ténéré 700",
+      "R3",
+      "R7"
+    ],
+    "Kawasaki": [
+      "Ninja 300",
+      "Ninja 500",
+      "Ninja ZX-4R",
+      "Ninja ZX-6R 636",
+      "Z 500",
+      "Z 900",
+      "Z H2",
+      "Versys-X 300",
+      "Versys 650",
+      "Vulcan S"
+    ],
+    "Suzuki": [
+      "GSX-8S",
+      "GSX-8R",
+      "Hayabusa",
+      "V-Strom 650",
+      "V-Strom 800 DE"
+    ],
+    "BMW": [
+      "G 310 R",
+      "G 310 GS",
+      "R 1300 GS",
+      "S 1000 RR",
+      "K 1600 B"
+    ],
+    "Harley-Davidson": [
+      "Street Bob",
+      "Fat Boy",
+      "Low Rider S",
+      "Street Glide",
+      "Road Glide",
+      "Pan America 1250"
+    ],
+    "KTM": [
+      "125 Duke",
+      "390 Duke",
+      "890 Duke",
+      "1390 Super Duke R",
+      "390 Adventure",
+      "1390 Super Adventure S"
+    ],
+    "Royal Enfield": [
+      "Classic 350",
+      "Classic 650",
+      "Meteor 350",
+      "Super Meteor 650",
+      "Himalayan 450"
+    ],
+    "Triumph": [
+      "Speed 400",
+      "Tiger 900",
+      "Tiger 1200",
+      "Trident 660",
+      "Street Triple RS"
+    ],
+    "Ducati": [
+      "Monster",
+      "Panigale V4",
+      "Multistrada V4",
+      "Streetfighter V4",
+      "Diavel V4"
+    ]
+  },
+  "Van": {
+    "Fiat": [
+      "Ducato",
+      "Fiorino",
+      "Ducato Furgão",
+      "Ducato Minibus"
+    ],
+    "Mercedes-Benz": [
+      "Sprinter 415",
+      "Sprinter 417",
+      "Sprinter 315",
+      "Sprinter 517",
+      "Sprinter Van Passageiro"
+    ],
+    "Renault": [
+      "Master",
+      "Kangoo",
+      "Trafic"
+    ],
+    "Ford": [
+      "Transit Furgão 350",
+      "Transit Minibus"
+    ],
+    "Peugeot": [
+      "Expert Furgão",
+      "Boxer Furgão"
+    ],
+    "Citroën": [
+      "Jumper Furgão",
+      "Jumpy Furgão"
+    ],
+    "Volkswagen": [
+      "Crafter Furgão",
+      "Transporter T6.1",
+      "Caddy"
+    ],
+    "Iveco": [
+      "Daily 35-170",
+      "Daily 45-170",
+      "Daily 50-170"
+    ],
+    "Toyota": [
+      "Hiace Furgão",
+      "Hiace Minibus"
+    ]
+  }
+}
